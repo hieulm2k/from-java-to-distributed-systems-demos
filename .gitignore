@@ -1,0 +1,26 @@
+### IntelliJ IDEA ###
+out/
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+### Build Tools (Maven & Gradle) ###
+target/
+build/
+.gradle/
+
+### OS & Logs ###
+.DS_Store
+Thumbs.db
+*.log
